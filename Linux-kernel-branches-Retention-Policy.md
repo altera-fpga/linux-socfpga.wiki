@@ -1,5 +1,3 @@
-**Official Intel SOCFPGA Linux repository.**
-
 This repository contains application Linux kernel source code.
 
 * There are two branches maintained in this repository, the mainline & LTS branch. 
