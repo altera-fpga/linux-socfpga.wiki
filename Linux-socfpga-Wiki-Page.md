@@ -1,4 +1,4 @@
-**Official Intel SOCFPGA Linux repository. **
+**Official Intel SOCFPGA Linux repository.**
 
 This repository contains application Linux kernel source code.
 
