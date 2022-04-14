@@ -1,8 +1,8 @@
 This repository contains Linux kernel source code for Intel FPGA devices.
 
-There are two branches maintained in this repository: 
-•	Mainline branch
-•	LTS branch
+There are two branches maintained in this repository:
+* Mainline branch
+* LTS branch
 
 The default branch is set to the latest LTS branch. 
 
